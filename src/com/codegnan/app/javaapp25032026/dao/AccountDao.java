@@ -15,7 +15,7 @@ public interface AccountDao {
 	List<Kyc> getAllKycs();
 	boolean saveAccount(Account account, Kyc kyc);
 	boolean updatePanInformationByAccountNumber(int accountNumber, String panNumber);
-	boolean updateAadhaarInformationByAccountNUmber(int accountNumber, String aadhaarNumber);
+	boolean updateAadhaarInformationByAccountNumber(int accountNumber, String aadhaarNumber);
 	boolean updateKycInformationByAccountNumber(int accountNumber, String panNumber, String aadhaarNumber);
 	boolean updateAccountNumber(int existingAccountNumber, int newAccountNumber);
 	boolean removeAccount(int accountNumber);

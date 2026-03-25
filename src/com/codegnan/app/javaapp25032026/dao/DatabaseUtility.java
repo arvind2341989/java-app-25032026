@@ -9,7 +9,7 @@ import java.sql.Statement;
 public class DatabaseUtility {
 	public static void loadDriverClass() {
 		try {
-			Class.forName("driver-class-name");
+			Class.forName("com.mysql.cj.jdbc.Driver");
 		} catch(ClassNotFoundException cnfEx) {
 			cnfEx.printStackTrace();
 		}
@@ -20,7 +20,7 @@ public class DatabaseUtility {
 		
 		try {
 			loadDriverClass();
-			connection = DriverManager.getConnection("db-connection-url", "db-username" ,"db-password");
+			connection = DriverManager.getConnection("jdbc:mysql://localhost:3306/cdg_hyd_jfs_050", "root" ,"root@123");
 		} catch(SQLException sqlEx) {
 			sqlEx.printStackTrace();
 		}
